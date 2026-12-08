@@ -1,0 +1,14 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Dependencies & logs
+node_modules/
+*.log
+
+# Original copyrighted game files & locally extracted assets
+# (Keep local for development; do not distribute publicly)
+original/
+assets/

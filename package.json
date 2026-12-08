@@ -1,0 +1,11 @@
+{
+  "name": "open-centurion",
+  "version": "0.1.0",
+  "private": true,
+  "license": "GPL-3.0-only",
+  "type": "module",
+  "description": "AI-assisted Vanilla JS reverse-engineering and recreation of Centurion: Defender of Rome",
+  "scripts": {
+    "dev": "node tools/serve.mjs"
+  }
+}
