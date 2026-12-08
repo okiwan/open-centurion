@@ -1,5 +1,7 @@
 # Open Centurion
 
+![Open Centurion Banner](docs/banner.jpg)
+
 An AI-assisted JavaScript reimplementation and reverse-engineering study of the 1990 MS-DOS game *Centurion: Defender of Rome*.
 
 ## Goals
@@ -15,6 +17,7 @@ open-centurion/
 ├── GEMINI.md             # Agent instructions & your personal workflow/coding preferences
 ├── original/             # Original MS-DOS game files (read-only reference, never modified)
 ├── docs/
+│   ├── banner.jpg        # Project README banner
 │   ├── ARCHITECTURE.md   # Technical decisions (Vanilla JS, Canvas, asset loading, copyright)
 │   ├── ROADMAP.md        # Staged development plan and task tracker
 │   └── RESOURCES.md      # Inventory, format specs, and RE notes for original/ files
